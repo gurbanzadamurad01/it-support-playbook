@@ -1,0 +1,57 @@
+name: "🆘 Ask for Help / Kömək İstə"
+description: "Stuck on an issue? Post the error and what you tried. / Çıxılmaz vəziyyətdəsən? Xətanı və nə sınadığını yaz."
+title: "[Help]: "
+labels: ["help-wanted", "question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🆘 Ask for Help / Kömək İstə
+        🇬🇧 The more detail you give, the faster someone can help. Remember to mask IPs, passwords, and client names.
+        🇦🇿 Nə qədər çox detal versən, bir o qədər tez kömək alarsan. IP, parol və müştəri adlarını gizlətməyi unutma.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What's the problem? / Problem nədir?"
+      description: "Describe what's happening and the exact error message. / Nə baş verir və dəqiq xəta mesajı nədir?"
+      placeholder: "e.g. 'Windows Update fails with error 0x80070422 after installing...'"
+    validations:
+      required: true
+
+  - type: input
+    id: os-device
+    attributes:
+      label: "OS / Device details — ƏS / Cihaz məlumatı"
+      placeholder: "e.g. Windows 10 22H2 / Lenovo ThinkPad T14 / Cisco Catalyst 2960"
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: "What have you already tried? / Artıq nə sınamısan?"
+      description: "List the steps you took so people don't repeat them. / Atdığın addımları sadala ki, təkrarlanmasın."
+      placeholder: |
+        - Restarted the service
+        - Ran sfc /scannow — no errors
+        - Reinstalled the driver
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Error logs / Screenshots (optional) — Xəta logları / Skrinşotlar (ixtiyari)"
+      description: "Paste logs or drag images here. Mask any sensitive data first. / Logları yapışdır və ya şəkilləri bura sürüklə. Əvvəlcə həssas məlumatı gizlət."
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirms
+    attributes:
+      label: "Confirmation / Təsdiq"
+      options:
+        - label: "I removed sensitive data (IPs, passwords, keys, client names). / Həssas məlumatı sildim."
+          required: true

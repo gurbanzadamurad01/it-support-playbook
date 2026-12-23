@@ -1,0 +1,106 @@
+name: "📝 New Solution / Yeni Həll"
+description: "Share a tested, real-world fix. / Yoxlanılmış, real həll paylaş."
+title: "[Solution]: "
+labels: ["solution", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 📝 Share a Solution / Həll Paylaş
+        🇬🇧 Fill in both English and Azerbaijani where you can. Mask all sensitive data (IPs, passwords, API keys, client names).
+        🇦🇿 Mümkün olan yerdə həm İngilis, həm Azərbaycan dilində doldur. Bütün həssas məlumatı gizlət (IP, parol, API açarı, müştəri adı).
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category / Kateqoriya"
+      description: "Which area does this belong to? / Hansı sahəyə aiddir?"
+      options:
+        - "Windows"
+        - "Network / Şəbəkə"
+        - "Hardware & Printers / Avadanlıq və Printerlər"
+        - "Email & Office / Email və Office"
+        - "Other / Digər"
+    validations:
+      required: true
+
+  - type: input
+    id: os-device
+    attributes:
+      label: "OS / Device / ƏS / Cihaz"
+      description: "What was this tested on? / Harada yoxlanıldı?"
+      placeholder: "e.g. Windows 11 23H2 / MikroTik RB750 / HP LaserJet M404"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: difficulty
+    attributes:
+      label: "Difficulty / Çətinlik"
+      options:
+        - "Easy / Asan"
+        - "Medium / Orta"
+        - "Advanced / Mürəkkəb"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem / Symptoms — Problem / Simptomlar"
+      description: "What breaks and how does it show up? / Nə pozulur və necə görünür?"
+      placeholder: "e.g. Printer shows 'Offline' after every reboot even though it's powered on."
+    validations:
+      required: true
+
+  - type: textarea
+    id: tools
+    attributes:
+      label: "Required Apps / Tools — Lazımi Proqramlar / Alətlər"
+      description: "Software needed before starting. / Başlamazdan əvvəl lazım olan proqramlar."
+      placeholder: "e.g. Driver Store Explorer (RAPR), CCleaner, PuTTY, WinMTR"
+    validations:
+      required: false
+
+  - type: textarea
+    id: commands
+    attributes:
+      label: "Commands — Əmrlər (CMD / PowerShell / CLI)"
+      description: "Ready-to-copy commands. Mask IPs/passwords. / Kopyalamağa hazır əmrlər. IP/parolları gizlət."
+      render: shell
+      placeholder: |
+        ipconfig /flushdns
+        Restart-Service -Name Spooler
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Step-by-Step Solution — Addım-addım Həll"
+      description: "Numbered steps, in order. Note where Administrator rights are required. / Nömrələnmiş, ardıcıl addımlar. Administrator hüquqları lazım olan yeri qeyd et."
+      placeholder: |
+        1. ...
+        2. ⚠️ Requires Administrator: ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: verification
+    attributes:
+      label: "Verification / Notes — Yoxlama / Qeydlər"
+      description: "How to confirm the fix + any warnings. / Həlli necə təsdiqləmək + xəbərdarlıqlar."
+      placeholder: "Run `ping <gateway>` — should reply. ⚠️ Backup registry before step 3."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirms
+    attributes:
+      label: "Confirmation / Təsdiq"
+      options:
+        - label: "I tested these steps myself. / Bu addımları özüm yoxladım."
+          required: true
+        - label: "I masked all sensitive data (IPs, passwords, keys, client names). / Bütün həssas məlumatı gizlətdim."
+          required: true

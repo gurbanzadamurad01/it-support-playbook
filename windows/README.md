@@ -1,0 +1,37 @@
+# 🪟 Windows
+
+Solutions for Windows desktop & server issues. / Windows masaüstü və server problemləri üçün həllər.
+
+---
+
+## 🇬🇧 What belongs here
+- **BSOD** (Blue Screen of Death) — stop codes, memory dumps, crash analysis
+- **Windows Update** — stuck updates, error codes (0x80070422, 0x800f081f...), reset components
+- **Drivers** — install/rollback, Driver Store cleanup, missing device drivers
+- **Disk cleanup & storage** — `temp`, `%temp%`, prefetch, `cleanmgr`, WinSxS, full C: drive
+- **User profiles** — corrupt profiles, temporary profile login, roaming issues
+- **Activation & licensing** — Windows/KMS activation errors
+- **Performance** — high CPU/RAM/disk, startup apps, services
+- **Boot & recovery** — BCD, Safe Mode, Startup Repair, bootloader
+
+## 📄 Guides in this folder
+- [Disk Cleanup Checklist](disk-cleanup-checklist.md) — free up space on a full C: drive
+
+---
+
+## 🇦🇿 Bura nə daxildir
+- **BSOD** (Mavi Ölüm Ekranı) — stop kodları, yaddaş dump-ları, qəza analizi
+- **Windows Update** — ilişən yeniləmələr, xəta kodları (0x80070422, 0x800f081f...), komponentlərin sıfırlanması
+- **Drayverlər** — quraşdırma/geri qaytarma, Driver Store təmizliyi, çatışmayan cihaz drayverləri
+- **Disk təmizliyi və yaddaş** — `temp`, `%temp%`, prefetch, `cleanmgr`, WinSxS, dolu C: diski
+- **İstifadəçi profilləri** — pozulmuş profillər, müvəqqəti profil girişi, roaming problemləri
+- **Aktivasiya və lisenziya** — Windows/KMS aktivasiya xətaları
+- **Performans** — yüksək CPU/RAM/disk, başlanğıc proqramları, xidmətlər
+- **Yükləmə və bərpa** — BCD, Safe Mode, Startup Repair, bootloader
+
+## 📄 Bu qovluqdakı təlimatlar
+- [Disk Təmizliyi Yoxlama Siyahısı](disk-cleanup-checklist.md) — dolu C: diskində yer boşaltmaq
+
+---
+
+➕ **Add a solution:** see [CONTRIBUTING.md](../CONTRIBUTING.md) / **Həll əlavə et:** bax [CONTRIBUTING.md](../CONTRIBUTING.md)
