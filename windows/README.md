@@ -13,9 +13,11 @@ Solutions for Windows desktop & server issues. / Windows masaüstü və server p
 - **Activation & licensing** — Windows/KMS activation errors
 - **Performance** — high CPU/RAM/disk, startup apps, services
 - **Boot & recovery** — BCD, Safe Mode, Startup Repair, bootloader
+- **System audit & inventory** — hardware/software inventory, security baselines, local reports
 
 ## 📄 Guides in this folder
 - [Disk Cleanup Checklist](disk-cleanup-checklist.md) — free up space on a full C: drive
+- [System Audit & Inventory: Belarc Advisor](system-audit-belarc-advisor.md) — generate a local hardware, software & security report *(personal use only; official download link)*
 
 ---
 
@@ -28,9 +30,11 @@ Solutions for Windows desktop & server issues. / Windows masaüstü və server p
 - **Aktivasiya və lisenziya** — Windows/KMS aktivasiya xətaları
 - **Performans** — yüksək CPU/RAM/disk, başlanğıc proqramları, xidmətlər
 - **Yükləmə və bərpa** — BCD, Safe Mode, Startup Repair, bootloader
+- **Sistem auditi və inventarizasiya** — aparat/proqram inventarı, təhlükəsizlik yoxlanışı, lokal hesabatlar
 
 ## 📄 Bu qovluqdakı təlimatlar
 - [Disk Təmizliyi Yoxlama Siyahısı](disk-cleanup-checklist.md) — dolu C: diskində yer boşaltmaq
+- [Sistem Auditi və İnventarizasiya: Belarc Advisor](system-audit-belarc-advisor.md) — lokal aparat, proqram və təhlükəsizlik hesabatı yaratmaq *(yalnız şəxsi istifadə üçün; rəsmi yükləmə linki)*
 
 ---
 
