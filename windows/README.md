@@ -18,6 +18,7 @@ Solutions for Windows desktop & server issues. / Windows masaüstü və server p
 ## 📄 Guides in this folder
 - [Disk Cleanup Checklist](disk-cleanup-checklist.md) — free up space on a full C: drive
 - [System Audit & Inventory: Belarc Advisor](system-audit-belarc-advisor.md) — generate a local hardware, software & security report *(personal use only; official download link)*
+- [Virtual PDF Printer: CutePDF Writer](pdf-printer-cutepdf-writer.md) — print to PDF locally with 256-bit AES password protection *(free for commercial & personal use)*
 
 ---
 
@@ -35,6 +36,7 @@ Solutions for Windows desktop & server issues. / Windows masaüstü və server p
 ## 📄 Bu qovluqdakı təlimatlar
 - [Disk Təmizliyi Yoxlama Siyahısı](disk-cleanup-checklist.md) — dolu C: diskində yer boşaltmaq
 - [Sistem Auditi və İnventarizasiya: Belarc Advisor](system-audit-belarc-advisor.md) — lokal aparat, proqram və təhlükəsizlik hesabatı yaratmaq *(yalnız şəxsi istifadə üçün; rəsmi yükləmə linki)*
+- [Virtual PDF Printer: CutePDF Writer](pdf-printer-cutepdf-writer.md) — 256-bit AES parol qoruması ilə lokal PDF çapı *(şəxsi və kommersiya istifadəsi üçün pulsuz)*
 
 ---
 
