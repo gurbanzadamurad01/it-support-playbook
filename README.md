@@ -29,7 +29,7 @@ There are two easy ways — no deep Git knowledge required:
 
 Full details: **[CONTRIBUTING.md](CONTRIBUTING.md)**
 
-> 💬 **Maintainers:** please enable **Discussions** (Settings → General → Features → ✅ Discussions) so specialists can ask open questions, share tips, and vote on ideas.
+> 💬 **Join the conversation:** Got an open question, quick tip, or idea? Share it in [GitHub Discussions](https://github.com/gurbanzadamurad01/it-support-playbook/discussions) — no Pull Request needed.
 
 ### 📋 Standard Solution Format
 Every solution follows the same structure so it's easy to scan:
@@ -67,7 +67,7 @@ Hər həll **praktik və yoxlanılmış** olmalıdır: lazım olan alətlər, ko
 
 Ətraflı: **[CONTRIBUTING.md](CONTRIBUTING.md)**
 
-> 💬 **Adminlər üçün:** zəhmət olmasa **Discussions** bölməsini aktiv edin (Settings → General → Features → ✅ Discussions) ki, mütəxəssislər açıq suallar versin, məsləhətlər paylaşsın və ideyalara səs versin.
+> 💬 **Söhbətə qoşulun:** Açıq sualınız, qısa məsləhətiniz və ya ideyanız var? Pull Request açmadan birbaşa [GitHub Discussions](https://github.com/gurbanzadamurad01/it-support-playbook/discussions) bölməsində paylaşın.
 
 ### 📋 Standart Həll Formatı
 Hər həll eyni quruluşa əməl edir ki, oxumaq asan olsun:
